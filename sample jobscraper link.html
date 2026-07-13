@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobRadar — Jul 2–3, 2026</title>
+<style>
+:root{--bg:#0d0f14;--sur:#13161e;--s2:#1a1e2a;--bdr:#252a38;--acc:#4f8ef7;--a2:#7c5af5;--grn:#22c55e;--amb:#f59e0b;--red:#ef4444;--pur:#a78bfa;--txt:#e2e8f0;--mut:#64748b;--mono:'JetBrains Mono','Fira Code',monospace;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--txt);font-family:var(--mono);font-size:13px;min-height:100vh;}
+.hdr{background:linear-gradient(135deg,#0d0f14,#13161e 60%,#0f111a);border-bottom:1px solid var(--bdr);padding:18px 26px 14px;position:sticky;top:0;z-index:100;}
+.htop{display:flex;align-items:center;gap:9px;margin-bottom:13px;flex-wrap:wrap;}
+.logo{width:30px;height:30px;background:linear-gradient(135deg,var(--acc),var(--a2));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;}
+h1{font-size:15px;font-weight:700;letter-spacing:.05em;}h1 span{color:var(--acc);}
+.bdg{background:var(--s2);border:1px solid var(--bdr);color:var(--mut);font-size:10px;padding:2px 8px;border-radius:12px;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;}
+.bdg.live{border-color:var(--grn);color:var(--grn);animation:pulse 2s infinite;}
+.bdg.d{border-color:var(--amb);color:var(--amb);}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+.ctrl{display:flex;gap:7px;flex-wrap:wrap;align-items:center;}
+.sw{position:relative;flex:1;min-width:150px;max-width:260px;}
+.sw::before{content:'⌕';position:absolute;left:8px;top:50%;transform:translateY(-50%);color:var(--mut);font-size:14px;pointer-events:none;}
+input,select{background:var(--s2);border:1px solid var(--bdr);color:var(--txt);font-family:var(--mono);font-size:12px;padding:6px 8px 6px 26px;border-radius:5px;outline:none;transition:border-color .18s;width:100%;}
+select{padding-left:8px;cursor:pointer;}input:focus,select:focus{border-color:var(--acc);}
+.sc2{display:flex;gap:5px;align-items:center;margin-left:auto;flex-wrap:wrap;}
+.chip{background:var(--s2);border:1px solid var(--bdr);font-size:11px;padding:3px 8px;border-radius:18px;color:var(--mut);white-space:nowrap;}
+.chip b{color:var(--txt);}
+.tw{padding:14px 26px 28px;overflow-x:auto;}
+table{width:100%;border-collapse:collapse;}
+thead th{background:var(--sur);color:var(--mut);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:9px 10px;text-align:left;border-bottom:1px solid var(--bdr);white-space:nowrap;user-select:none;cursor:pointer;}
+thead th:hover{color:var(--acc);}
+thead th.sa::after{content:' ▲';font-size:9px;}thead th.sd::after{content:' ▼';font-size:9px;}
+tbody tr{border-bottom:1px solid var(--bdr);transition:background .1s;}
+tbody tr:hover{background:var(--s2);}tbody tr.hidden{display:none;}
+td{padding:9px 10px;vertical-align:middle;}
+td.num{color:var(--mut);font-size:11px;text-align:center;min-width:28px;}
+.jt a{color:var(--acc);text-decoration:none;font-weight:600;font-size:12px;line-height:1.35;}
+.jt a:hover{text-decoration:underline;color:#7db3ff;}
+.cp{display:inline-block;font-size:9px;font-weight:700;padding:1px 5px;border-radius:3px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px;}
+.core{background:rgba(79,142,247,.15);color:var(--acc);border:1px solid rgba(79,142,247,.3);}
+.adj{background:rgba(167,139,250,.15);color:var(--pur);border:1px solid rgba(167,139,250,.3);}
+.co{font-size:11px;color:var(--txt);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:145px;}
+.lc{font-size:11px;color:var(--mut);max-width:125px;line-height:1.3;}
+.tag{display:inline-block;padding:2px 6px;border-radius:3px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;}
+.ft{background:rgba(34,197,94,.12);color:var(--grn);border:1px solid rgba(34,197,94,.25);}
+.ct{background:rgba(245,158,11,.12);color:var(--amb);border:1px solid rgba(245,158,11,.25);}
+.pt{background:rgba(139,92,246,.12);color:var(--pur);border:1px solid rgba(139,92,246,.25);}
+.ot{background:rgba(100,116,139,.12);color:var(--mut);border:1px solid var(--bdr);}
+.lv{display:inline-block;padding:2px 5px;border-radius:3px;font-size:9px;color:var(--mut);border:1px solid var(--bdr);background:var(--sur);white-space:nowrap;}
+.sal{font-size:11px;color:var(--grn);white-space:nowrap;}
+.sal.none{color:var(--mut);font-style:italic;}
+.app{font-size:11px;white-space:nowrap;font-weight:600;}
+.app.hot{color:#fb923c;}.app.norm{color:var(--mut);font-weight:400;}
+.pd{font-size:11px;white-space:nowrap;font-weight:600;}
+.d3{color:var(--grn);}.d2{color:var(--amb);}.dold{color:var(--mut);font-weight:400;}
+.h1b{font-size:10px;white-space:nowrap;text-align:center;}
+.hY{color:var(--grn);font-weight:700;}.hN{color:var(--red);}.hU{color:var(--mut);}
+.vb{display:inline-block;background:var(--s2);border:1px solid var(--bdr);color:var(--acc);font-family:var(--mono);font-size:10px;font-weight:600;padding:3px 8px;border-radius:4px;text-decoration:none;white-space:nowrap;transition:background .13s,border-color .13s;}
+.vb:hover{background:rgba(79,142,247,.12);border-color:var(--acc);}
+.es{text-align:center;padding:44px 20px;color:var(--mut);font-size:12px;display:none;}
+.ftr{border-top:1px solid var(--bdr);padding:12px 26px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--mut);font-size:11px;}
+.ftr b{color:var(--txt);}.dot{color:var(--bdr);}
+.leg{display:flex;gap:12px;flex-wrap:wrap;padding:8px 26px 0;font-size:10px;color:var(--mut);}
+.lr{display:flex;align-items:center;gap:4px;}
+</style>
+</head>
+<body>
+<div class="hdr">
+  <div class="htop">
+    <div class="logo">🔍</div>
+    <h1>Job<span>Radar</span></h1>
+    <span class="bdg live">● Live</span>
+    <span class="bdg d">⭐ Jul 2–3, 2026</span>
+    <span class="bdg">200 scraped · 4 runs</span>
+    <span class="bdg">Core + Adjacent · H1B</span>
+  </div>
+  <div class="ctrl">
+    <div class="sw"><input type="text" id="q" placeholder="Search title, company, location…" oninput="go()"></div>
+    <select id="tf" onchange="go()" style="min-width:115px"><option value="">All Types</option><option value="Full-time">Full-time</option><option value="Contract">Contract</option><option value="Part-time">Part-time</option></select>
+    <select id="catf" onchange="go()" style="min-width:120px"><option value="">All Categories</option><option value="core">Core PM/TPM/BA</option><option value="adj">Adjacent</option></select>
+    <select id="h1bf" onchange="go()" style="min-width:130px"><option value="">All H1B</option><option value="Y">✅ Sponsors H1B</option><option value="U">❓ Unknown</option><option value="N">❌ No Sponsor</option></select>
+    <select id="df" onchange="go()" style="min-width:120px"><option value="">All Dates</option><option value="2026-07-03">Jul 3</option><option value="2026-07-02">Jul 2</option></select>
+    <div class="sc2"><div class="chip">Total: <b id="tc">—</b></div><div class="chip">Showing: <b id="sc">—</b></div></div>
+  </div>
+</div>
+<div class="leg">
+  <div class="lr"><span class="cp core">Core</span>PM/TPM/BA/Strategy/Ops/Delivery</div>
+  <div class="lr"><span class="cp adj">Adjacent</span>Clinical/Deployment/Impl/Research/Product Ops</div>
+  <div class="lr"><span style="color:var(--grn);font-weight:700">✅</span>H1B confirmed · <span style="color:var(--red)">❌</span>No filings · <span style="color:var(--mut)">❓</span>Unknown · 🔥 200+ applicants</div>
+</div>
+<div class="tw">
+<table>
+  <thead><tr>
+    <th onclick="srt(0)">#</th>
+    <th onclick="srt(1)">Job Title</th>
+    <th onclick="srt(2)">Company</th>
+    <th onclick="srt(3)">Location</th>
+    <th onclick="srt(4)">Type</th>
+    <th onclick="srt(5)">Level</th>
+    <th onclick="srt(6)">Salary</th>
+    <th onclick="srt(7)">Applicants</th>
+    <th onclick="srt(8)">Posted</th>
+    <th onclick="srt(9)">H1B</th>
+    <th>Link</th>
+  </tr></thead>
+  <tbody id="tb"></tbody>
+</table>
+<div class="es" id="es">🔭 No results match your filters.</div>
+</div>
+<div class="ftr">
+  <span>📋 <b id="ft2">—</b> jobs</span><span class="dot">|</span>
+  <span>Fetched <b>Jul 3, 2026</b> · 4 Apify runs · 200 items scraped</span><span class="dot">|</span>
+  <span>H1B data from myvisajobs.com · verify before applying</span><span class="dot">|</span>
+  <span>TPM · PM · BA · Strategy · Delivery · Deployment · Impl · Clinical PM · IT PM · Healthcare PM · Product Ops</span>
+</div>
+<script>
+const H={
+  "Tesla":"Y","Amazon":"Y","Google":"Y","Meta":"Y","Apple":"Y","Microsoft":"Y","Oracle":"Y","SAP":"Y",
+  "Waymo":"Y","Rivian":"Y","Sandisk":"Y","Applied Materials":"Y","Lam Research":"Y","AMD":"Y",
+  "ByteDance":"Y","TikTok USDS Joint Venture":"Y","Anduril Industries":"Y","Nordstrom":"Y",
+  "SiriusXM":"Y","HP":"Y","Walmart":"Y","iCapital":"U","Axon":"U","Form Energy":"U",
+  "Moloco":"U","Nscale":"U","Sesame":"U","Fluidstack":"U","Nuro":"U","Rockwell Automation":"Y",
+  "Beacon Biosignals":"U","Aditi Consulting":"Y","Raytheon":"Y","General Dynamics":"Y",
+  "Boeing":"Y","CACI International Inc":"Y","EY":"Y","CVS Health":"Y","Kyndryl":"Y",
+  "Tata Consultancy Services":"Y","Regeneron":"Y","Novartis":"Y","Bristol Myers Squibb":"Y",
+  "Biogen":"Y","Genentech":"Y","Thermo Fisher Scientific":"Y","IQVIA":"Y","Parexel":"Y",
+  "Fortrea":"Y","Medpace":"Y","PSI CRO":"Y","Mass General Brigham":"Y","Emory University":"Y",
+  "Johnson & Johnson MedTech":"Y","Johnson & Johnson":"Y","Catalent":"Y","Olympus Corporation":"Y",
+  "Baylor Scott & White Health":"Y","Elevance Health":"Y","Cooper University Health Care":"U",
+  "Premier Research":"U","Precision For Medicine":"U","Worldwide Clinical Trials":"U",
+  "CTI Clinical Trial and Consulting Services":"U","Iambic":"U","Bracco Imaging":"U",
+  "Cabaletta Bio":"U","LabConnect":"U","BioSpace":"U","Michigan Medicine":"U","WHOOP":"U",
+  "Stepful":"U","Fred Hutch":"Y","Mindlance":"U","Talent Groups":"U","Milestone Technologies":"U",
+  "GE Vernova":"Y","T-Mobile":"Y","Peregrine":"U","CoreWeave":"U","Citi":"Y",
+  "Justworks":"U","Crown Equipment Corporation":"N","OpenAI":"U","NVIDIA":"Y",
+  "Robert Half":"U","TEKsystems":"Y","GXO Logistics":"Y","Primary Talent Partners":"U",
+  "Global Technical Talent":"U","Insight Global":"U","Synectics Inc.":"U","Akraya":"U",
+  "ConsultNet Technology Services and Solutions":"U","Atmosfy":"U","Trane Technologies":"Y",
+};
+function h1b(co){
+  if(H[co]) return H[co];
+  for(const k of Object.keys(H)){if(co.toLowerCase().includes(k.toLowerCase())||k.toLowerCase().includes(co.toLowerCase())) return H[k];}
+  return 'U';
+}
+function h1bTag(co){
+  const v=h1b(co);
+  if(v==='Y') return {l:'✅ Yes',c:'hY',v:'Y'};
+  if(v==='N') return {l:'❌ No',c:'hN',v:'N'};
+  return {l:'❓ Unk',c:'hU',v:'U'};
+}
+
+const RAW=[
+  // ══ RUN 1: TPM / PM / Associate PM ══
+  {id:"4436374613",title:"Technical Program Manager, Cell Formation",co:"Tesla",loc:"San Diego, CA",type:"Full-time",lvl:"Entry level",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-program-manager-cell-formation-at-tesla-4436374613"},
+  {id:"4436380397",title:"Technical Program Manager, NPI Remanufacturing",co:"Tesla",loc:"Sparks, NV",type:"Full-time",lvl:"Entry level",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-program-manager-npi-remanufacturing-at-tesla-4436380397"},
+  {id:"4436418721",title:"Program Operations Manager, Virtual Power Plants",co:"Tesla",loc:"Austin, TX",type:"Full-time",lvl:"Entry level",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/program-operations-manager-virtual-power-plants-at-tesla-4436418721"},
+  {id:"4436382359",title:"Project Manager, Customer Support",co:"Tesla",loc:"Draper, UT",type:"Full-time",lvl:"Entry level",sal:"",app:54,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-manager-customer-support-at-tesla-4436382359"},
+  {id:"4426632091",title:"Program Manager III, Deployments – Google Beam",co:"Google",loc:"San Francisco, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:27,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/program-manager-iii-deployments-google-beam-at-google-4426632091"},
+  {id:"4426628357",title:"Program Manager III, Deployments – Google Beam",co:"Google",loc:"Mountain View, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:30,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/program-manager-iii-deployments-google-beam-at-google-4426628357"},
+  {id:"4427655760",title:"Sr Technical Program Manager, Amazon MGM Studios Tech",co:"Amazon",loc:"Culver City, CA",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:42,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/sr-technical-program-manager-amazon-mgm-studios-tech-at-amazon-4427655760"},
+  {id:"4387284959",title:"Sr. Technical Program Manager, Core Engineering",co:"Amazon",loc:"San Francisco, CA",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:71,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/sr-technical-program-manager-core-engineering-core-engineering-at-amazon-4387284959"},
+  {id:"4433157289",title:"Sr. TPM — Feed Ranking & Recommendations",co:"Meta",loc:"Bellevue, WA",type:"Full-time",lvl:"Not Applicable",sal:"$199K–$272K/yr",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/sr-technical-program-manager-%E2%80%94-feed-ranking-recommendations-at-meta-4433157289"},
+  {id:"4368491380",title:"Staff TPM, High Voltage Distribution",co:"Rivian",loc:"Tustin, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:58,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/staff-technical-program-manager-high-voltage-distribution-at-rivian-4368491380"},
+  {id:"4416722224",title:"Staff TPM, Simulation Infrastructure Resource Mgmt",co:"Waymo",loc:"Kirkland, WA",type:"Full-time",lvl:"Not Applicable",sal:"",app:116,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/staff-technical-program-manager-simulation-infrastructure-resource-management-at-waymo-4416722224"},
+  {id:"4387414091",title:"Technology Program Manager – Associate / AVP",co:"iCapital",loc:"New York, NY",type:"Full-time",lvl:"Not Applicable",sal:"",app:117,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/technology-program-manager-associate-assistant-vice-president-at-icapital-4387414091"},
+  {id:"4416994547",title:"Senior Technical Program Manager II",co:"Axon",loc:"Washington, US",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:120,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/senior-technical-program-manager-ii-at-axon-4416994547"},
+  {id:"4411552514",title:"Senior Principal Technical Program Manager",co:"Oracle",loc:"Austin, TX",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:38,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/senior-principal-technical-program-manager-at-oracle-4411552514"},
+  {id:"4436415675",title:"Sr. Technical Program Manager 2 (Hybrid)",co:"Nordstrom",loc:"Seattle, WA",type:"Full-time",lvl:"Not Applicable",sal:"",app:27,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/sr-technical-program-manager-2-hybrid-seattle-wa-at-nordstrom-4436415675"},
+  {id:"4435264469",title:"Senior Strategic AI Program & Release Manager",co:"SAP",loc:"Palo Alto, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/senior-strategic-ai-program-release-manager-at-sap-4435264469"},
+  {id:"4433141761",title:"Manager, Technology Operations",co:"Walmart",loc:"Sunnyvale, CA",type:"Full-time",lvl:"Not Applicable",sal:"$104K–$202K/yr",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/usa-manager-technology-operations-at-walmart-4433141761"},
+  {id:"4436401321",title:"Sr. TPM, Operational Excellence – USDS",co:"TikTok USDS Joint Venture",loc:"San Jose, CA",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/senior-technical-program-manager-operational-excellence-usds-at-tiktok-usds-joint-venture-4436401321"},
+  {id:"4432793967",title:"Technical Project/Program Manager",co:"Applied Materials",loc:"Santa Clara, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:52,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-project-program-manager-at-applied-materials-4432793967"},
+  {id:"4426668159",title:"Sr. Mgr, Technical Program Management",co:"Lam Research",loc:"Fremont, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:73,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/sr-mgr-technical-program-mgmt-at-lam-research-4426668159"},
+  {id:"4427633681",title:"Senior TPM, PES",co:"Anduril Industries",loc:"Costa Mesa, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/senior-technical-program-manager-pes-at-anduril-industries-4427633681"},
+  {id:"4436436164",title:"Software Program Manager",co:"HP",loc:"Austin, TX",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/software-program-manager-at-hp-4436436164"},
+  {id:"4436372492",title:"AI Co-Innovation Engineering Program Manager",co:"Rockwell Automation",loc:"Austin, TX",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/ai-co-innovation-engineering-program-manager-at-rockwell-automation-4436372492"},
+  {id:"4417438936",title:"Senior TPM, Information Security & Infrastructure",co:"SiriusXM",loc:"New York, NY",type:"Full-time",lvl:"Not Applicable",sal:"",app:34,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/senior-technical-program-manager-information-security-and-infrastructure-engineering-at-siriusxm-4417438936"},
+  {id:"4436466320",title:"TPM – Semiconductor & Memory Test Solutions",co:"Sandisk",loc:"Milpitas, CA",type:"Full-time",lvl:"Mid-Senior level",sal:"$107K–$178K/yr",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-program-manager-%E2%80%93-semiconductor-memory-test-solutions-at-sandisk-4436466320"},
+  {id:"4435296035",title:"Sr. Data Center Technical Program Manager",co:"Supermicro",loc:"San Jose, CA",type:"Full-time",lvl:"Mid-Senior level",sal:"$180K–$195K/yr",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/sr-data-center-technical-program-manager-29307-at-supermicro-4435296035"},
+  {id:"4436426255",title:"Technical Project Manager",co:"Aditi Consulting",loc:"Seattle, WA",type:"Contract",lvl:"Entry level",sal:"$66–$68/hr",app:29,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-project-manager-at-aditi-consulting-4436426255"},
+  {id:"4436384946",title:"Program Manager",co:"Aditi Consulting",loc:"Portland, OR",type:"Contract",lvl:"Entry level",sal:"$57/hr",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/program-manager-at-aditi-consulting-4436384946"},
+  {id:"4413478816",title:"Sr. Program Manager",co:"Beacon Biosignals",loc:"Boston, MA",type:"Full-time",lvl:"Not Applicable",sal:"",app:200,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/sr-program-manager-at-beacon-biosignals-4413478816"},
+  {id:"4407036717",title:"Staff Program Manager, Office of the CEO",co:"Nuro",loc:"Mountain View, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:200,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/staff-program-manager-office-of-the-ceo-at-nuro-4407036717"},
+  {id:"4386554358",title:"Technical Program Manager, Data",co:"Sesame",loc:"San Francisco, CA",type:"Full-time",lvl:"Not Applicable",sal:"$200K–$260K/yr",app:200,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-program-manager-data-at-sesame-4386554358"},
+  {id:"4408506344",title:"TPM – GPU Infrastructure",co:"Nscale",loc:"Seattle, WA",type:"Full-time",lvl:"Not Applicable",sal:"",app:200,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-program-manager-%E2%80%93-gpu-infrastructure-at-nscale-4408506344"},
+  {id:"4391679460",title:"Principal Technical Program Manager",co:"hackajob",loc:"New York, NY",type:"Full-time",lvl:"Not Applicable",sal:"$190K–$260K/yr",app:109,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/principal-technical-program-manager-at-hackajob-4391679460"},
+  {id:"4435288311",title:"TPM, Supply Chain",co:"Fluidstack",loc:"Austin, TX",type:"Full-time",lvl:"Not Applicable",sal:"$200K–$275K/yr",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-program-manager-supply-chain-at-fluidstack-4435288311"},
+  {id:"4387604194",title:"Staff TPM, Engineering",co:"Form Energy",loc:"Berkeley, CA",type:"Full-time",lvl:"Not Applicable",sal:"$147K–$184K/yr",app:121,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/staff-technical-program-manager-engineering-at-form-energy-4387604194"},
+  {id:"4435241726",title:"Technical Project Manager – Resource Management",co:"ByteDance",loc:"San Jose, CA",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-project-manager-resource-management-at-bytedance-4435241726"},
+  // ══ RUN 2: Project Manager / BA / Tech PM ══
+  {id:"4436421691",title:"Project Manager, SC Implementations – Travel",co:"GXO Logistics",loc:"Texas, US",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-manager-sc-implementations-1st-shift-travel-at-gxo-logistics-inc-4436421691"},
+  {id:"4436410869",title:"IT Project Manager",co:"Primary Talent Partners",loc:"Tualatin, OR",type:"Contract",lvl:"Entry level",sal:"$55–$65/hr",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/it-project-manager-at-primary-talent-partners-4436410869"},
+  {id:"4434225143",title:"Project Coordinator",co:"TEKsystems",loc:"Orlando, FL",type:"Full-time",lvl:"Not Applicable",sal:"",app:28,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-coordinator-at-teksystems-4434225143"},
+  {id:"4436390055",title:"Project Coordinator",co:"TEKsystems",loc:"Patchogue, NY",type:"Contract",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-coordinator-at-teksystems-4436390055"},
+  {id:"4435239196",title:"Project Manager",co:"Trane Technologies",loc:"Davidson, NC",type:"Full-time",lvl:"Not Applicable",sal:"",app:36,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-manager-at-trane-technologies-4435239196"},
+  {id:"4436468907",title:"Project Coordinator",co:"Jubilant Pharma Limited",loc:"Spokane, WA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/project-coordinator-at-jubilant-pharma-limited-4436468907"},
+  {id:"4436404714",title:"Project Coordinator",co:"Seyfarth Shaw LLP",loc:"Atlanta, GA",type:"Full-time",lvl:"Not Applicable",sal:"",app:30,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-coordinator-at-seyfarth-shaw-llp-4436404714"},
+  {id:"4436408646",title:"Project Coordinator",co:"Seyfarth Shaw LLP",loc:"Chicago, IL",type:"Full-time",lvl:"Not Applicable",sal:"",app:34,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-coordinator-at-seyfarth-shaw-llp-4436408646"},
+  {id:"4436704000",title:"Project/Program Manager III",co:"Akraya",loc:"California, US",type:"Contract",lvl:"Entry level",sal:"",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/project-program-manager-iii-26-01112-at-akraya-inc-4436704000"},
+  {id:"4425301045",title:"Project Manager",co:"Global Technical Talent",loc:"Columbus, OH",type:"Contract",lvl:"Entry level",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-manager-at-global-technical-talent-an-inc-5000-company-4425301045"},
+  {id:"4435253669",title:"Assistant Project Manager",co:"Insight Global",loc:"Kansas City Metro",type:"Full-time",lvl:"Entry level",sal:"$50K–$55K/yr",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/assistant-project-manager-at-insight-global-4435253669"},
+  {id:"4434636664",title:"Project Manager",co:"Atmosfy",loc:"United States (Remote)",type:"Contract",lvl:"Entry level",sal:"$60K–$85K/yr",app:119,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-manager-at-atmosfy-4434636664"},
+  {id:"4436365273",title:"Salesforce Project Manager (Remote)",co:"ConsultNet Technology Services",loc:"South Jordan, UT",type:"Other",lvl:"Entry level",sal:"",app:57,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/salesforce-project-manager-remote-at-consultnet-technology-services-and-solutions-4436365273"},
+  {id:"4436424152",title:"Project Manager II – Project Coordinator",co:"Texas Health and Human Services",loc:"Austin, TX",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-manager-ii-project-coordinator-at-texas-health-and-human-services-4436424152"},
+  {id:"4436734475",title:"Project Analyst",co:"Robert Half",loc:"Cornelius, NC",type:"Full-time",lvl:"Not Applicable",sal:"$80K–$90K/yr",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/project-analyst-at-robert-half-4436734475"},
+  {id:"4436726713",title:"Project Coordinator",co:"Robert Half",loc:"Parsippany, NJ",type:"Temporary",lvl:"Not Applicable",sal:"$25–$27/hr",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/project-coordinator-at-robert-half-4436726713"},
+  // ══ RUN 3: Delivery / Deployment / Strategy / Implementation ══
+  {id:"4406421093",title:"Technical Project Manager – Data Center Deployment",co:"AMD",loc:"Austin, TX",type:"Full-time",lvl:"Mid-Senior level",sal:"$162K–$243K/yr",app:200,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/technical-project-manager-data-center-deployment-at-amd-4406421093"},
+  {id:"4426171201",title:"Project Lead, Global Cloud Operations",co:"SAP",loc:"Allen, TX",type:"Full-time",lvl:"Not Applicable",sal:"",app:56,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/project-lead-global-cloud-operations-at-sap-4426171201"},
+  {id:"4385086429",title:"SAP Delivery Excellence – Deployment Manager",co:"EY",loc:"Philadelphia, PA",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/sap-delivery-excellence-deployment-manager-location-open-at-ey-4385086429"},
+  {id:"4385080667",title:"SAP Delivery Excellence – Deployment Manager",co:"EY",loc:"Hoboken, NJ",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/sap-delivery-excellence-deployment-manager-location-open-at-ey-4385080667"},
+  {id:"4435404581",title:"Delivery Manager",co:"Kyndryl",loc:"California, US",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:25,date:"2026-07-03",cat:"core",link:"https://www.linkedin.com/jobs/view/delivery-manager-at-kyndryl-4435404581"},
+  {id:"4432789906",title:"Lead IT Solution Delivery Manager",co:"Boeing",loc:"Hazelwood, MO",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/lead-information-technology-solution-delivery-manager-at-boeing-4432789906"},
+  {id:"4436146234",title:"Manager, Enterprise Release Management",co:"CVS Health",loc:"Miami-Fort Lauderdale",type:"Full-time",lvl:"Not Applicable",sal:"",app:66,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/manager-enterprise-release-management-at-cvs-health-4436146234"},
+  {id:"4383471102",title:"Deployment Strategist",co:"Peregrine",loc:"San Francisco, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:200,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/deployment-strategist-at-peregrine-4183471102"},
+  {id:"4384715212",title:"Technical Deployment Lead",co:"CoreWeave",loc:"New York, NY",type:"Full-time",lvl:"Not Applicable",sal:"",app:81,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/technical-deployment-lead-at-coreweave-4384715212"},
+  {id:"4435299532",title:"Manager, Strategy & Analytics – Business Trends",co:"Xometry",loc:"Waltham, MA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/manager-strategy-analytics-%E2%80%93-business-trends-sourcing-operation-at-xometry-4435299532"},
+  {id:"4427577359",title:"Systems & Software Delivery Lead – Project Manager",co:"Crown Equipment Corporation",loc:"New Bremen, OH",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/systems-and-software-delivery-lead-project-manager-indefinite-us-work-authorization-required-at-crown-equipment-corporation-4427577359"},
+  {id:"4436495444",title:"Onsite Implementation Manager",co:"Propio Language Services",loc:"California, CA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/onsite-implementation-manager-at-propio-language-services-4436495444"},
+  {id:"4435390359",title:"Service Delivery Specialist",co:"T-Mobile",loc:"New York, NY",type:"Full-time",lvl:"Not Applicable",sal:"",app:32,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/service-delivery-specialist-at-t-mobile-4435390359"},
+  // ══ RUN 4: Clinical PM / Healthcare PM / Product Ops / IT PM ══
+  {id:"4409097079",title:"Project Manager",co:"Catalent",loc:"Greenville, NC",type:"Full-time",lvl:"Not Applicable",sal:"",app:66,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/project-manager-at-catalent-4409097079"},
+  {id:"4436419908",title:"Project Manager",co:"Catalent",loc:"Philadelphia, PA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/project-manager-at-catalent-4436419908"},
+  {id:"4436145505",title:"Senior PM, Health Data Solutions",co:"Mass General Brigham",loc:"Somerville, MA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/senior-project-manager-health-data-solutions-at-mass-general-brigham-4436145505"},
+  {id:"4436411426",title:"Project Intermediate Manager",co:"Michigan Medicine",loc:"Ann Arbor, MI",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/project-intermediate-manager-at-michigan-medicine-4436411426"},
+  {id:"4433133693",title:"Research Project Manager – Public Health",co:"Emory University",loc:"Atlanta, GA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/research-project-manager-rollins-school-of-public-health-at-emory-university-4433133693"},
+  {id:"4436414937",title:"Library Services Project Manager",co:"Johnson & Johnson MedTech",loc:"New York City Metro",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/library-services-project-manager-at-johnson-johnson-medtech-4436414937"},
+  {id:"4433161964",title:"Clinical Research Manager",co:"Thermo Fisher Scientific",loc:"Las Vegas, NV",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/clinical-research-manager-at-thermo-fisher-scientific-4433161964"},
+  {id:"4433179316",title:"Clinical Research Manager",co:"Thermo Fisher Scientific",loc:"Austin, TX",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/clinical-research-manager-at-thermo-fisher-scientific-4433179316"},
+  {id:"4428738157",title:"Associate Director, eCOA Project Management",co:"IQVIA",loc:"Durham, NC",type:"Full-time",lvl:"Not Applicable",sal:"",app:89,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/associate-director-ecoa-project-management-at-iqvia-4428738157"},
+  {id:"4435244273",title:"Regional Site Start-Up II – FSP",co:"Parexel",loc:"United States (Remote)",type:"Full-time",lvl:"Not Applicable",sal:"",app:26,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/regional-site-start-up-ii-fsp-at-parexel-4435244273"},
+  {id:"4354723880",title:"Study Start-Up Project Manager",co:"Medpace",loc:"Denver, CO",type:"Full-time",lvl:"Not Applicable",sal:"",app:167,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/study-start-up-project-manager-at-medpace-4354723880"},
+  {id:"4427662107",title:"Sr. Clinical PM or PM II – Cell & Gene Therapy",co:"Fortrea",loc:"Durham, NC",type:"Full-time",lvl:"Not Applicable",sal:"",app:46,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/senior-clinical-project-manager-or-project-manager-ii-cell-gene-therapy-at-fortrea-4427662107"},
+  {id:"4427656175",title:"Sr. Clinical PM or CPM II – Ophthalmology",co:"Fortrea",loc:"Durham, NC",type:"Full-time",lvl:"Not Applicable",sal:"",app:39,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/sr-clinical-project-manager-or-clinical-project-manager-ii-ophthalmology-at-fortrea-4427656175"},
+  {id:"4423183019",title:"Project Coordination Associate",co:"PSI CRO",loc:"Durham, NC",type:"Full-time",lvl:"Associate",sal:"",app:46,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/project-coordination-associate-at-psi-cro-4423183019"},
+  {id:"4423166611",title:"Project Coordination Associate",co:"PSI CRO",loc:"King of Prussia, PA",type:"Full-time",lvl:"Associate",sal:"",app:35,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/project-coordination-associate-at-psi-cro-4423166611"},
+  {id:"4425960977",title:"Clinical Research Engagement Lead – San Antonio/Austin TX",co:"Genentech",loc:"San Antonio, TX",type:"Full-time",lvl:"Associate",sal:"",app:33,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/clinical-research-engagement-lead-crel-central-region-san-antonio-austin-tx-at-genentech-4425960977"},
+  {id:"4414033785",title:"Research Program Manager, Distributed Research",co:"WHOOP",loc:"Boston, MA",type:"Full-time",lvl:"Not Applicable",sal:"",app:200,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/research-program-manager-distributed-research-at-whoop-4414033785"},
+  {id:"4408502764",title:"Senior Manager, Healthcare Strategy & Operations",co:"Stepful",loc:"New York, NY",type:"Full-time",lvl:"Not Applicable",sal:"$165K–$190K/yr",app:200,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/senior-manager-healthcare-strategy-operations-at-stepful-4408502764"},
+  {id:"4433116121",title:"Program Manager",co:"Bristol Myers Squibb",loc:"Lawrence, NJ",type:"Contract",lvl:"Mid-Senior level",sal:"",app:25,date:"2026-07-02",cat:"core",link:"https://www.linkedin.com/jobs/view/program-manager-at-bristol-myers-squibb-4433116121"},
+  {id:"4414030789",title:"Clinical Program Lead – RLT Focus",co:"Novartis",loc:"Cambridge, MA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/clinical-program-lead-cpl-rlt-focus-at-novartis-4414030789"},
+  {id:"4436467490",title:"Clinical Research Program Director",co:"Elevance Health",loc:"Newton, MA",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/clinical-research-program-director-at-elevance-health-4436467490"},
+  {id:"4424808890",title:"Manager, Global Site Start-Up Lead",co:"Regeneron",loc:"Armonk, NY",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/manager-global-site-start-up-lead-at-regeneron-4424808890"},
+  {id:"4416737408",title:"Forward Deployed Engineer, Gov",co:"OpenAI",loc:"San Francisco, CA",type:"Full-time",lvl:"Not Applicable",sal:"$145K–$280K/yr",app:99,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/forward-deployed-engineer-gov-at-openai-4416737408"},
+  {id:"4408555488",title:"Senior Project Manager – Neuroscience",co:"Premier Research",loc:"United States (Remote)",type:"Full-time",lvl:"Not Applicable",sal:"",app:200,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/senior-project-manager-neuroscience-at-premier-research-4408555488"},
+  {id:"4427635715",title:"Clinical Trial Manager",co:"Milestone Technologies",loc:"Foster City, CA",type:"Contract",lvl:"Not Applicable",sal:"",app:28,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/clinical-trial-manager-at-milestone-technologies-inc-4427635715"},
+  {id:"4436404246",title:"Clinical Trial Manager",co:"Mindlance",loc:"United States (Remote)",type:"Contract",lvl:"Mid-Senior level",sal:"$60–$64/hr",app:32,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/clinical-trial-manager-at-mindlance-4436404246"},
+  {id:"4343387294",title:"Senior Clinical PM – up to $15K sign-on",co:"CTI Clinical Trial and Consulting",loc:"United States (Remote)",type:"Full-time",lvl:"Not Applicable",sal:"",app:200,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/senior-clinical-project-manager-up-to-%2415k-sign-on-bonus%21-at-cti-clinical-trial-and-consulting-services-4343387294"},
+  {id:"4427662102",title:"Senior Biospecimen Project Manager",co:"LabConnect",loc:"Johnson City, TN",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:89,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/senior-biospecimen-project-manager-at-labconnect-4427662102"},
+  {id:"4406975942",title:"Senior Project Manager – Oncology",co:"Precision For Medicine",loc:"United States (Remote)",type:"Full-time",lvl:"Not Applicable",sal:"",app:25,date:"2026-07-03",cat:"adj",link:"https://www.linkedin.com/jobs/view/senior-project-manager-oncology-at-precision-for-medicine-4406975942"},
+  {id:"4418292488",title:"Associate Director, Clinical Research",co:"Bracco Imaging",loc:"Princeton, NJ",type:"Full-time",lvl:"Mid-Senior level",sal:"",app:100,date:"2026-07-02",cat:"adj",link:"https://www.linkedin.com/jobs/view/associate-director-clinical-research-at-bracco-imaging-4418292488"},
+];
+
+const seen=new Set();
+const jobs=RAW.filter(j=>{if(seen.has(j.id))return false;seen.add(j.id);return true;});
+let sCol=-1,sAsc=true;
+
+function tTag(t){
+  if(t==='Full-time')return`<span class="tag ft">Full-time</span>`;
+  if(t==='Contract')return`<span class="tag ct">Contract</span>`;
+  if(t==='Part-time')return`<span class="tag pt">Part-time</span>`;
+  return`<span class="tag ot">${t||'—'}</span>`;
+}
+function render(data){
+  const tb=document.getElementById('tb');tb.innerHTML='';
+  data.forEach((j,i)=>{
+    const hot=j.app>=200?' 🔥':'';
+    const appCl=j.app>=200?'hot':'norm';
+    const sal=j.sal?`<span class="sal">${j.sal}</span>`:`<span class="sal none">—</span>`;
+    const lvlTxt=(j.lvl&&j.lvl!=='Not Applicable')?j.lvl:'—';
+    const lvlOp=j.lvl==='Not Applicable'?'opacity:.4':'';
+    const isJ3=j.date==='2026-07-03';
+    const dateCls=isJ3?'d3':'d2';
+    const dateLabel=isJ3?'⭐ Jul 3':'Jul 2';
+    const catPill=`<span class="cp ${j.cat}">${j.cat==='core'?'Core':'Adjacent'}</span>`;
+    const ht=h1bTag(j.co);
+    tb.innerHTML+=`<tr data-t="${j.title.toLowerCase()}" data-co="${j.co.toLowerCase()}" data-lo="${j.loc.toLowerCase()}" data-type="${j.type}" data-cat="${j.cat}" data-h1b="${ht.v}" data-date="${j.date}">
+      <td class="num">${i+1}</td>
+      <td class="jt">${catPill}<br><a href="${j.link}" target="_blank" rel="noopener">${j.title}${hot}</a></td>
+      <td><div class="co" title="${j.co}">${j.co}</div></td>
+      <td><div class="lc">${j.loc}</div></td>
+      <td>${tTag(j.type)}</td>
+      <td><span class="lv" style="${lvlOp}">${lvlTxt}</span></td>
+      <td>${sal}</td>
+      <td><span class="app ${appCl}">${j.app}</span></td>
+      <td><span class="pd ${dateCls}">${dateLabel}</span></td>
+      <td class="h1b"><span class="${ht.c}">${ht.l}</span></td>
+      <td><a class="vb" href="${j.link}" target="_blank" rel="noopener">View →</a></td>
+    </tr>`;
+  });
+  upd(data.length);
+}
+function go(){
+  const q=document.getElementById('q').value.toLowerCase();
+  const tf=document.getElementById('tf').value;
+  const catf=document.getElementById('catf').value;
+  const h1bf=document.getElementById('h1bf').value;
+  const df=document.getElementById('df').value;
+  const rows=document.querySelectorAll('#tb tr');
+  let v=0;
+  rows.forEach(r=>{
+    const ok=(!q||[r.dataset.t,r.dataset.co,r.dataset.lo].some(x=>x.includes(q)))&&(!tf||r.dataset.type===tf)&&(!catf||r.dataset.cat===catf)&&(!h1bf||r.dataset.h1b===h1bf)&&(!df||r.dataset.date===df);
+    r.classList.toggle('hidden',!ok);if(ok)v++;
+  });
+  document.getElementById('sc').textContent=v;
+  document.getElementById('es').style.display=v===0?'block':'none';
+}
+function upd(n){document.getElementById('tc').textContent=jobs.length;document.getElementById('sc').textContent=n;document.getElementById('ft2').textContent=jobs.length;}
+function srt(col){
+  document.querySelectorAll('thead th').forEach(t=>t.classList.remove('sa','sd'));
+  sAsc=sCol===col?!sAsc:true;sCol=col;
+  document.querySelectorAll('thead th')[col].classList.add(sAsc?'sa':'sd');
+  const keys=['id','title','co','loc','type','lvl','sal','app','date','h1b'];
+  const k=keys[col];
+  const s=[...jobs].sort((a,b)=>{
+    const va=k==='h1b'?h1b(a.co):(a[k]??'');
+    const vb=k==='h1b'?h1b(b.co):(b[k]??'');
+    return typeof va==='number'?(sAsc?va-vb:vb-va):(sAsc?String(va).localeCompare(String(vb)):String(vb).localeCompare(String(va)));
+  });
+  render(s);go();
+}
+render(jobs);
+</script>
+</body>
+</html>
